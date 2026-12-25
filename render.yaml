@@ -1,0 +1,16 @@
+services:
+  - type: web
+    name: task-board
+    runtime: node
+    plan: free
+    buildCommand: npm ci --include=dev && npm run build
+    startCommand: npm start
+    healthCheckPath: /healthz
+    envVars:
+      - key: NODE_VERSION
+        value: "24"
+      - key: NODE_ENV
+        value: production
+      # Requests arrive through Cloudflare and Render's own proxy.
+      - key: TRUST_PROXY
+        value: "2"
