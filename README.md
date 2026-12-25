@@ -2,6 +2,8 @@
 
 A shared Kanban board. Drag tasks between columns and everyone with the link sees it happen live.
 
+**[Try it live](https://task-board-clzz.onrender.com)** (free hosting, so the first visit can take a minute, and boards are cleared when it restarts)
+
 ![The board in light mode](docs/screenshot.png)
 
 ## Features
